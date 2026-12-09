@@ -6,12 +6,42 @@ A curated portfolio of my open-source contributions, highlighting bug fixes, fea
 
 | Project | Contribution | Status | Pull Request |
 |---|---|---|---|
+| Next.js | Turbopack Dynamic Import Fix | Merged | [#103006](https://github.com/vercel/next.js/pull/103006) |
 | Orval | Angular Code Generation | Merged | [#4717](https://github.com/orval-labs/orval/pull/4717) |
 | LibreDB Studio | Session Authentication Fix | Merged | [#3021](https://github.com/libredb/libredb-studio/pull/3021) |
 
 ## Contributions
 
-### 1. [Orval](https://github.com/orval-labs/orval) — Angular HttpClient Code Generation
+### 1. [Next.js](https://github.com/vercel/next.js) — Turbopack Dynamic Import Fix
+
+An open-source React framework developed and maintained by Vercel.
+
+**Status:** Merged  
+**Contribution Type:** Bug Fix  
+**Date:** December 2026
+
+#### Implementation
+
+- Fixed a Turbopack lazy dynamic import activation failure affecting the Pages Router's `_app` component.
+- Identified the root cause involving incorrect page-route resolution, which resulted in `PageNotFoundError` and unactivated module proxies.
+- Implemented global endpoint resolution and ensured endpoint writes completed before serving lazy chunks.
+- Added browser-based regression tests covering both `_app`-owned and page-owned dynamic imports on cold development servers.
+- Reproduced and validated the original failure before and after the fix, securing maintainer approval and merge into the official `canary` branch.
+
+#### Technical Details
+
+- **Tech Stack:** TypeScript, Next.js, React, Turbopack
+- **Validation:** 40 targeted tests passed, regression tests verified across multiple cold starts, and Next.js build, lint, and formatting checks passed.
+
+#### Links
+
+- [Official Repository](https://github.com/vercel/next.js)
+- [Original Issue #102994](https://github.com/vercel/next.js/issues/102994)
+- [Merged Pull Request #103006](https://github.com/vercel/next.js/pull/103006)
+
+---
+
+### 2. [Orval](https://github.com/orval-labs/orval) — Angular HttpClient Code Generation
 
 An OpenAPI-to-TypeScript API client generator.
 
@@ -40,7 +70,7 @@ An OpenAPI-to-TypeScript API client generator.
 
 ---
 
-### 2. [LibreDB Studio](https://github.com/libredb/libredb-studio) — Session Authentication Fix
+### 3. [LibreDB Studio](https://github.com/libredb/libredb-studio) — Session Authentication Fix
 
 An open-source database management studio.
 
